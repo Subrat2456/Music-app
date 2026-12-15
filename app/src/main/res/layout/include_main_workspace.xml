@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main_workspace_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/studio_bg_app"
+    android:orientation="vertical">
+
+    <!-- Horizontal Screen Navigation Tabs -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="38dp"
+        android:background="@color/studio_bg_panel_alt"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:id="@+id/screen_tabs_container"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="6dp"
+            android:paddingEnd="6dp" />
+    </HorizontalScrollView>
+
+    <!-- Active Screen Stage Container -->
+    <FrameLayout
+        android:id="@+id/screen_stage_container"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+</LinearLayout>

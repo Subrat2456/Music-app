@@ -1,0 +1,6 @@
+{
+  "name": "SA Music Studio",
+  "description": "Offline-first native Android musical instrument workstation and mobile DAW featuring 112 instruments, 88-key multi-touch piano, Indian classical studio, beat sequencer, and real-time audio DSP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

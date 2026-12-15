@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:background="@color/studio_bg_panel_alt"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp">
+
+            <Button
+                android:id="@+id/btn_taal_teentaal"
+                style="@style/StudioButton"
+                android:layout_width="wrap_content"
+                android:layout_height="32dp"
+                android:text="▶ Teentaal (16)"
+                android:textSize="11sp" />
+
+            <Button
+                android:id="@+id/btn_taal_keharwa"
+                style="@style/StudioButton"
+                android:layout_width="wrap_content"
+                android:layout_height="32dp"
+                android:layout_marginStart="4dp"
+                android:text="▶ Keharwa (8)"
+                android:textSize="11sp" />
+
+            <Button
+                android:id="@+id/btn_taal_dadra"
+                style="@style/StudioButton"
+                android:layout_width="wrap_content"
+                android:layout_height="32dp"
+                android:layout_marginStart="4dp"
+                android:text="▶ Dadra (6)"
+                android:textSize="11sp" />
+
+            <Button
+                android:id="@+id/btn_taal_odissi"
+                style="@style/StudioButton"
+                android:layout_width="wrap_content"
+                android:layout_height="32dp"
+                android:layout_marginStart="4dp"
+                android:text="▶ Odissi Mardala (16)"
+                android:textSize="11sp" />
+
+            <Button
+                android:id="@+id/btn_taal_stop"
+                style="@style/StudioDangerButton"
+                android:layout_width="wrap_content"
+                android:layout_height="32dp"
+                android:layout_marginStart="6dp"
+                android:text="■ Stop Taal"
+                android:textSize="11sp" />
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <com.example.ui.views.TablaStageView
+        android:id="@+id/tabla_stage_view"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+</LinearLayout>

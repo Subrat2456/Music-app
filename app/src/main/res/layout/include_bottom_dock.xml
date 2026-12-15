@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/bottom_dock_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/studio_bg_panel"
+    android:orientation="vertical">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/studio_border" />
+
+    <!-- Dock Header Strip -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="36dp"
+        android:background="@color/studio_bg_panel_alt"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="6dp"
+        android:paddingEnd="6dp">
+
+        <HorizontalScrollView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:id="@+id/dock_tabs_container"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:orientation="horizontal" />
+        </HorizontalScrollView>
+
+        <TextView
+            android:id="@+id/tv_rec_timer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:layout_marginEnd="6dp"
+            android:fontFamily="monospace"
+            android:text="00:00.0"
+            android:textColor="@color/studio_text_muted"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/btn_dock_collapse"
+            style="@style/StudioButton"
+            android:layout_width="34dp"
+            android:layout_height="28dp"
+            android:contentDescription="@string/cd_dock_collapse"
+            android:minWidth="34dp"
+            android:minHeight="28dp"
+            android:padding="0dp"
+            android:text="▲" />
+    </LinearLayout>
+
+    <!-- Collapsible Dock Body -->
+    <FrameLayout
+        android:id="@+id/dock_body_container"
+        android:layout_width="match_parent"
+        android:layout_height="156dp"
+        android:padding="6dp"
+        android:visibility="gone" />
+</LinearLayout>

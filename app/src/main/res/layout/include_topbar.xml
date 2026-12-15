@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HorizontalScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/topbar_scroll"
+    android:layout_width="match_parent"
+    android:layout_height="48dp"
+    android:background="@color/studio_bg_panel"
+    android:fillViewport="true"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:id="@+id/topbar_container"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="6dp"
+        android:paddingEnd="6dp">
+
+        <Button
+            android:id="@+id/btn_toggle_left"
+            style="@style/StudioButton"
+            android:layout_width="40dp"
+            android:layout_height="36dp"
+            android:contentDescription="@string/cd_toggle_left"
+            android:text="☰" />
+
+        <LinearLayout
+            android:id="@+id/brand_badge"
+            android:layout_width="wrap_content"
+            android:layout_height="34dp"
+            android:layout_marginStart="5dp"
+            android:background="@drawable/bg_tab_active"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp">
+
+            <TextView
+                android:id="@+id/tv_brand_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="♪ SA STUDIO"
+                android:textColor="@color/studio_accent"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <Spinner
+            android:id="@+id/spinner_top_instrument"
+            android:layout_width="148dp"
+            android:layout_height="36dp"
+            android:layout_marginStart="5dp"
+            android:background="@drawable/bg_studio_input"
+            android:paddingStart="6dp"
+            android:paddingEnd="6dp" />
+
+        <!-- Transport BPM Pill -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:layout_marginStart="6dp"
+            android:background="@drawable/bg_studio_input"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="6dp"
+            android:paddingEnd="4dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="BPM"
+                android:textColor="@color/studio_text_muted"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btn_bpm_minus"
+                style="@style/StudioButton"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:layout_marginStart="4dp"
+                android:minWidth="28dp"
+                android:minHeight="28dp"
+                android:padding="0dp"
+                android:text="−" />
+
+            <TextView
+                android:id="@+id/tv_bpm_value"
+                android:layout_width="36dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="120"
+                android:textColor="@color/studio_text_primary"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btn_bpm_plus"
+                style="@style/StudioButton"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:minWidth="28dp"
+                android:minHeight="28dp"
+                android:padding="0dp"
+                android:text="+" />
+
+            <Button
+                android:id="@+id/btn_tap_tempo"
+                style="@style/StudioButton"
+                android:layout_width="wrap_content"
+                android:layout_height="28dp"
+                android:layout_marginStart="4dp"
+                android:minHeight="28dp"
+                android:paddingStart="6dp"
+                android:paddingEnd="6dp"
+                android:text="@string/btn_tap"
+                android:textSize="10sp" />
+
+            <Button
+                android:id="@+id/btn_metronome"
+                style="@style/StudioButton"
+                android:layout_width="32dp"
+                android:layout_height="28dp"
+                android:layout_marginStart="3dp"
+                android:contentDescription="@string/cd_metronome"
+                android:minWidth="32dp"
+                android:minHeight="28dp"
+                android:padding="0dp"
+                android:text="⏱" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btn_record"
+            style="@style/StudioDangerButton"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:layout_marginStart="6dp"
+            android:text="@string/btn_rec" />
+
+        <Button
+            android:id="@+id/btn_play"
+            style="@style/StudioButton"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:layout_marginStart="4dp"
+            android:text="@string/btn_play" />
+
+        <Button
+            android:id="@+id/btn_stop"
+            style="@style/StudioButton"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:layout_marginStart="4dp"
+            android:text="@string/btn_stop" />
+
+        <com.example.ui.views.StereoMeterView
+            android:id="@+id/stereo_meter"
+            android:layout_width="20dp"
+            android:layout_height="28dp"
+            android:layout_marginStart="6dp"
+            android:contentDescription="@string/cd_stereo_meter" />
+
+        <Spinner
+            android:id="@+id/spinner_language"
+            android:layout_width="76dp"
+            android:layout_height="34dp"
+            android:layout_marginStart="6dp"
+            android:background="@drawable/bg_studio_input"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp" />
+
+        <Button
+            android:id="@+id/btn_orientation_toggle"
+            style="@style/StudioButton"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:layout_marginStart="4dp"
+            android:contentDescription="@string/cd_toggle_orientation"
+            android:text="↻ Land" />
+
+        <Button
+            android:id="@+id/btn_settings"
+            style="@style/StudioButton"
+            android:layout_width="38dp"
+            android:layout_height="36dp"
+            android:layout_marginStart="4dp"
+            android:contentDescription="@string/cd_settings"
+            android:text="⚙" />
+
+        <Button
+            android:id="@+id/btn_toggle_right"
+            style="@style/StudioButton"
+            android:layout_width="38dp"
+            android:layout_height="36dp"
+            android:layout_marginStart="4dp"
+            android:contentDescription="@string/cd_toggle_right"
+            android:text="🎛" />
+    </LinearLayout>
+</HorizontalScrollView>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="studio_bg_app">#FF0C0E14</color>
+    <color name="studio_bg_panel">#FF131722</color>
+    <color name="studio_bg_panel_alt">#FF1A202E</color>
+    <color name="studio_bg_card">#FF1E2536</color>
+    <color name="studio_bg_input">#FF0A0C10</color>
+    <color name="studio_border">#FF2A3347</color>
+    <color name="studio_border_light">#FF3A4661</color>
+    <color name="studio_text_primary">#FFF0F4FC</color>
+    <color name="studio_text_secondary">#FF9AA7C2</color>
+    <color name="studio_text_muted">#FF62708C</color>
+    <color name="studio_accent">#FFF59E0B</color>
+    <color name="studio_accent_hover">#FFFBBF24</color>
+    <color name="studio_accent_2">#FF3B82F6</color>
+    <color name="studio_danger">#FFEF4444</color>
+    <color name="studio_success">#FF10B981</color>
+</resources>

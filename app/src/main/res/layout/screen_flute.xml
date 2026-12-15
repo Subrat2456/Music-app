@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:background="@color/studio_bg_panel_alt"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp">
+
+        <Button
+            android:id="@+id/btn_flute_blow"
+            style="@style/StudioButton"
+            android:layout_width="wrap_content"
+            android:layout_height="34dp"
+            android:text="🌬 Blow Air: OFF"
+            android:textSize="11.5sp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="Tap finger holes to change Swara (Sa Re Ga Ma Pa Dha Ni)"
+            android:textColor="@color/studio_text_secondary"
+            android:textSize="11sp" />
+    </LinearLayout>
+
+    <com.example.ui.views.FluteSurfaceView
+        android:id="@+id/flute_surface_view"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+</LinearLayout>

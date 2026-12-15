@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SA Music Studio</string>
+    <string name="studio_full_title">SA MUSIC STUDIO PROFESSIONAL</string>
+    <string name="studio_subtitle">Virtual Musical Instrument Workstation &amp; Mobile DAW • v1.0.0</string>
+    <string name="studio_meta">Developed &amp; Owned by Subrat • Offline-First Native Android DSP Engine</string>
+    <string name="launch_studio_btn">LAUNCH STUDIO &amp; UNLOCK AUDIO</string>
+    <string name="brand_short">SA STUDIO</string>
+    <string name="default_project_name">Untitled Studio Session</string>
+
+    <string name="instruments_header_en">Instruments (%1$d)</string>
+    <string name="instruments_header_hi">वाद्य यंत्र (%1$d)</string>
+    <string name="instruments_header_or">ବାଦ୍ୟଯନ୍ତ୍ର (%1$d)</string>
+
+    <string name="search_instruments_hint">Search 112 instruments…</string>
+    <string name="filter_favorites">★ Favorites</string>
+    <string name="filter_recent">🕒 Recent</string>
+
+    <string name="sound_dsp_header">Sound &amp; DSP Engine</string>
+    <string name="btn_rec">● REC</string>
+    <string name="btn_play">▶ PLAY</string>
+    <string name="btn_pause">❚❚</string>
+    <string name="btn_stop">■ STOP</string>
+    <string name="btn_tap">TAP</string>
+    <string name="btn_sustain_off">Sustain: OFF</string>
+    <string name="btn_sustain_on">Sustain: ON</string>
+    <string name="btn_panic">Panic Off</string>
+
+    <string name="dock_sequencer">Beat Sequencer</string>
+    <string name="dock_mixer">Mixing Console</string>
+    <string name="dock_chords">Chord Pads</string>
+    <string name="dock_visualizer">Oscilloscope &amp; Spectrum</string>
+    <string name="dock_recordings">Recordings (%1$d)</string>
+
+    <string name="cd_toggle_left">Toggle Instrument Library</string>
+    <string name="cd_toggle_right">Toggle Sound DSP Controls</string>
+    <string name="cd_toggle_orientation">Toggle Landscape or Portrait Orientation</string>
+    <string name="cd_settings">Studio Settings</string>
+    <string name="cd_metronome">Toggle Metronome</string>
+    <string name="cd_dock_collapse">Expand or Collapse Bottom Dock</string>
+    <string name="cd_stereo_meter">Master Stereo Level Meter</string>
+</resources>

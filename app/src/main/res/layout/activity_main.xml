@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/studio_bg_app">
+
+    <!-- Portrait Primary Vertical Stack -->
+    <LinearLayout
+        android:id="@+id/app_shell"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <include layout="@layout/include_topbar" />
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <include layout="@layout/include_main_workspace" />
+
+            <!-- Scrim for Portrait Slide-Over Panels -->
+            <View
+                android:id="@+id/drawer_scrim"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="#88000000"
+                android:visibility="gone"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <!-- Portrait Left Drawer (Instruments) -->
+            <FrameLayout
+                android:id="@+id/left_panel_container"
+                android:layout_width="270dp"
+                android:layout_height="match_parent"
+                android:layout_gravity="start"
+                android:visibility="gone"
+                android:elevation="10dp">
+                <include layout="@layout/include_left_panel" />
+            </FrameLayout>
+
+            <!-- Portrait Right Drawer (Sound & DSP) -->
+            <FrameLayout
+                android:id="@+id/right_panel_container"
+                android:layout_width="270dp"
+                android:layout_height="match_parent"
+                android:layout_gravity="end"
+                android:visibility="gone"
+                android:elevation="10dp">
+                <include layout="@layout/include_right_panel" />
+            </FrameLayout>
+        </FrameLayout>
+
+        <include layout="@layout/include_bottom_dock" />
+    </LinearLayout>
+
+    <include layout="@layout/include_splash_overlay" />
+</FrameLayout>

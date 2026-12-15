@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_harmonium_cabinet"
+    android:orientation="vertical"
+    android:padding="6dp">
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FF1F0E05"
+        android:padding="6dp"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn_stop_bass"
+                style="@style/StudioAccentButton"
+                android:layout_width="wrap_content"
+                android:layout_height="34dp"
+                android:text="Bass"
+                android:textSize="11sp" />
+
+            <Button
+                android:id="@+id/btn_stop_male"
+                style="@style/StudioAccentButton"
+                android:layout_width="wrap_content"
+                android:layout_height="34dp"
+                android:layout_marginStart="4dp"
+                android:text="Male"
+                android:textSize="11sp" />
+
+            <Button
+                android:id="@+id/btn_stop_female"
+                style="@style/StudioButton"
+                android:layout_width="wrap_content"
+                android:layout_height="34dp"
+                android:layout_marginStart="4dp"
+                android:text="Female"
+                android:textSize="11sp" />
+
+            <Button
+                android:id="@+id/btn_stop_drone_sa"
+                style="@style/StudioButton"
+                android:layout_width="wrap_content"
+                android:layout_height="34dp"
+                android:layout_marginStart="4dp"
+                android:text="Drone Sa"
+                android:textSize="11sp" />
+
+            <Button
+                android:id="@+id/btn_stop_drone_pa"
+                style="@style/StudioButton"
+                android:layout_width="wrap_content"
+                android:layout_height="34dp"
+                android:layout_marginStart="4dp"
+                android:text="Drone Pa"
+                android:textSize="11sp" />
+
+            <Button
+                android:id="@+id/btn_bellows_pump"
+                style="@style/StudioAccentButton"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:layout_marginStart="8dp"
+                android:text="AIR: 85% (Tap Pump)"
+                android:textSize="11sp" />
+
+            <Button
+                android:id="@+id/btn_auto_bellows"
+                style="@style/StudioAccentButton"
+                android:layout_width="wrap_content"
+                android:layout_height="34dp"
+                android:layout_marginStart="6dp"
+                android:text="Auto Air: ON"
+                android:textSize="11sp" />
+
+            <Button
+                android:id="@+id/btn_harm_coupler"
+                style="@style/StudioAccentButton"
+                android:layout_width="wrap_content"
+                android:layout_height="34dp"
+                android:layout_marginStart="4dp"
+                android:text="Coupler: ON"
+                android:textSize="11sp" />
+
+            <Spinner
+                android:id="@+id/spinner_harm_scale"
+                android:layout_width="140dp"
+                android:layout_height="34dp"
+                android:layout_marginStart="6dp"
+                android:background="@drawable/bg_studio_input" />
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <HorizontalScrollView
+        android:id="@+id/harm_hscroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="6dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:scrollbars="horizontal">
+
+        <com.example.ui.views.PianoKeyboardView
+            android:id="@+id/harm_keyboard_view"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent" />
+    </HorizontalScrollView>
+</LinearLayout>
